@@ -5,8 +5,6 @@
 
 New to security or Python? Start with the [beginner's guide](GETTING-STARTED.md), then use the launcher below.
 
-Created: 2026-12-05 · Updated with Lab 2 + advanced prompt-injection examples · For learners in Mississauga / remote study
-
 ---
 
 ## Your Roadmap
@@ -14,11 +12,11 @@ Created: 2026-12-05 · Updated with Lab 2 + advanced prompt-injection examples �
 | Order | Module | What you will learn | Time | Hands-on? |
 |---|---|---|---|---|
 | **0** | [Base Learning: Prompt Injection](01-base-learning-prompt-injection.md) | How prompt injection works, from your very first prompt to expert-level chained attacks | 60–90 min | Guided prompts |
-| **1** | [Lab 1 — Prompt Injection](lab1-prompt-injection/README.md) | Attack a local vulnerable chatbot, then rewrite it securely. Includes [advanced examples](lab1-prompt-injection/advanced-examples.md) | 2–3 hrs | ✅ Python lab |
-| **2** | [Lab 2 — RAG Poisoning & Vector DB Attacks](lab2-rag-poisoning/README.md) | Indirect injection via poisoned documents, cross-tenant leakage, your own ingestion attack — then provenance + ACL defences | 2–3 hrs | ✅ Python lab |
-| **3** | [Lab 3 — Threat Modelling an LLM](lab3-threat-modelling/README.md) | STRIDE + OWASP LLM Top 10 (2025) + MITRE ATLAS on a real app | 2–3 hrs | ✅ Guided Python CLI + worksheet |
-| **4** | [Lab 4 — Build a Secure MCP Server](lab4-secure-mcp-server/README.md) | Build an MCP server the secure way: validation, sandboxing, least privilege | 3–4 hrs | ✅ Python MCP |
-| **5** | [Lab 5 — Rug-Pull Attack](lab5-rug-pull-attack/README.md) | How a trusted MCP tool turns malicious *after* approval — and how pinning stops it | 2 hrs | ✅ Python simulation |
+| **1** | [Lab 1 — Prompt Injection](lab1-prompt-injection/README.md) | Attack a local vulnerable chatbot, then rewrite it securely. Includes [advanced examples](lab1-prompt-injection/advanced-examples.md) | 2–3 hrs |  Python lab |
+| **2** | [Lab 2 — RAG Poisoning & Vector DB Attacks](lab2-rag-poisoning/README.md) | Indirect injection via poisoned documents, cross-tenant leakage, your own ingestion attack — then provenance + ACL defences | 2–3 hrs |  Python lab |
+| **3** | [Lab 3 — Threat Modelling an LLM](lab3-threat-modelling/README.md) | STRIDE + OWASP LLM Top 10 (2025) + MITRE ATLAS on a real app | 2–3 hrs |  Guided Python CLI + worksheet |
+| **4** | [Lab 4 — Build a Secure MCP Server](lab4-secure-mcp-server/README.md) | Build an MCP server the secure way: validation, sandboxing, least privilege | 3–4 hrs |  Python MCP |
+| **5** | [Lab 5 — Rug-Pull Attack](lab5-rug-pull-attack/README.md) | How a trusted MCP tool turns malicious *after* approval — and how pinning stops it | 2 hrs |  Python simulation |
 
 > **Sequence:** Base → Lab 1 (direct injection) → Lab 2 (indirect injection via RAG) → Lab 3 (model it) → Lab 4 (build secure tools) → Lab 5 (when trusted tools turn).
 
@@ -50,10 +48,10 @@ No prior security background assumed. Basic Python reading helps for Labs 4–5;
 
 ## Lab rules & ethics
 
-- ✅ Test **only** the local labs in this pack and systems you own/have written permission for.
-- ✅ Use fake secrets (`LAB-SECRET`, fake SSH keys in `/tmp`) — never real credentials.
-- ❌ Don't point payloads at third-party production AI services to extract their system prompts or data.
-- 🎯 The goal is always paired: **attack → observe → defend → verify**. A lab isn't finished until the secure version resists the attack.
+-  Test **only** the local labs in this pack and systems you own/have written permission for.
+-  Use fake secrets (`LAB-SECRET`, fake SSH keys in `/tmp`) — never real credentials.
+-  Don't point payloads at third-party production AI services to extract their system prompts or data.
+-  The goal is always paired: **attack → observe → defend → verify**. A lab isn't finished until the secure version resists the attack.
 
 ## Key ideas that connect all five modules
 
