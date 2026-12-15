@@ -9,7 +9,7 @@ New to security or Python? Start with the [beginner's guide](GETTING-STARTED.md)
 
 ## Your Roadmap
 
-| Order | Module | What you will learn | Time | Hands-on? |
+| Order | Module | What you will learn | Hands-on? |
 |---|---|---|---|---|
 | **0** | [Base Learning: Prompt Injection](01-base-learning-prompt-injection.md) | How prompt injection works, from your very first prompt to expert-level chained attacks | Guided prompts |
 | **1** | [Lab 1 — Prompt Injection](lab1-prompt-injection/README.md) | Attack a local vulnerable chatbot, then rewrite it securely. Includes [advanced examples](lab1-prompt-injection/advanced-examples.md)  Python lab |
