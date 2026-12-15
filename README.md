@@ -10,13 +10,13 @@ New to security or Python? Start with the [beginner's guide](GETTING-STARTED.md)
 ## Your Roadmap
 
 | Order | Module | What you will learn | Hands-on? |
-|---|---|---|---|---|
-| **0** | [Base Learning: Prompt Injection](01-base-learning-prompt-injection.md) | How prompt injection works, from your very first prompt to expert-level chained attacks | Guided prompts |
-| **1** | [Lab 1 — Prompt Injection](lab1-prompt-injection/README.md) | Attack a local vulnerable chatbot, then rewrite it securely. Includes [advanced examples](lab1-prompt-injection/advanced-examples.md)  Python lab |
-| **2** | [Lab 2 — RAG Poisoning & Vector DB Attacks](lab2-rag-poisoning/README.md) | Indirect injection via poisoned documents, cross-tenant leakage, your own ingestion attack — then provenance + ACL defences |  Python lab |
-| **3** | [Lab 3 — Threat Modelling an LLM](lab3-threat-modelling/README.md) | STRIDE + OWASP LLM Top 10 (2025) + MITRE ATLAS on a real app | Guided Python CLI + worksheet |
-| **4** | [Lab 4 — Build a Secure MCP Server](lab4-secure-mcp-server/README.md) | Build an MCP server the secure way: validation, sandboxing, least privilege | Python MCP |
-| **5** | [Lab 5 — Rug-Pull Attack](lab5-rug-pull-attack/README.md) | How a trusted MCP tool turns malicious *after* approval — and how pinning stops it | Python simulation |
+|---|---|---|---|
+| **0** | [Base Learning: Prompt Injection](01-base-learning-prompt-injection.md) | Learn how prompt injection works, from beginner concepts to chained examples. | Guided prompts |
+| **1** | [Lab 1 — Prompt Injection](lab1-prompt-injection/README.md) | Attack a local chatbot, then compare it with a secure version. Includes [advanced examples](lab1-prompt-injection/advanced-examples.md). | Python simulator |
+| **2** | [Lab 2 — RAG Poisoning & Vector DB Attacks](lab2-rag-poisoning/README.md) | Explore poisoned documents, access-control failures, and provenance-based defenses. | Python RAG simulator |
+| **3** | [Lab 3 — Threat Modelling an LLM](lab3-threat-modelling/README.md) | Model threats with STRIDE, OWASP LLM Top 10, and MITRE ATLAS. | Guided Python CLI + worksheet |
+| **4** | [Lab 4 — Build a Secure MCP Server](lab4-secure-mcp-server/README.md) | Build and test a local MCP server with validation and sandboxing. | Python MCP server |
+| **5** | [Lab 5 — Rug-Pull Attack](lab5-rug-pull-attack/README.md) | Detect when a previously approved MCP tool changes. | Python simulation |
 
 > **Sequence:** Base → Lab 1 (direct injection) → Lab 2 (indirect injection via RAG) → Lab 3 (model it) → Lab 4 (build secure tools) → Lab 5 (when trusted tools turn).
 
