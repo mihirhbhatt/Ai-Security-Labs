@@ -1,0 +1,33 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Test and build output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Local lab data and generated state
+lab2-rag-poisoning/documents/untrusted-my-upload.txt
+lab3-threat-modelling/threat-model-results.csv
+lab5-rug-pull-attack/.rugpull_state
+lab5-rug-pull-attack/pinned_tools.json
+lab5-rug-pull-attack/lab5_fake_secret.txt
+
+# Optional local Node tooling
+node_modules/

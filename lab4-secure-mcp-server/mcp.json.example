@@ -1,0 +1,12 @@
+{
+  "_comment": "Example MCP client config (e.g. Claude Desktop / Cursor style). Note the pinned, exact command with no shell interpolation, and env vars passed explicitly - never inherit your whole shell env into a third-party server.",
+  "mcpServers": {
+    "secure-lab-tools": {
+      "command": "python3",
+      "args": ["/absolute/path/to/AI-Security-Labs/lab4-secure-mcp-server/secure_mcp_server.py"],
+      "env": {
+        "LAB_NOTES_DIR": "/absolute/path/to/AI-Security-Labs/lab4-secure-mcp-server/notes"
+      }
+    }
+  }
+}

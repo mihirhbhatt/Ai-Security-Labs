@@ -1,0 +1,4 @@
+Account types
+We offer Chequing, Savings, and Youth accounts.
+Chequing is for everyday spending. Savings is for setting money aside.
+Youth accounts are for customers under 18.

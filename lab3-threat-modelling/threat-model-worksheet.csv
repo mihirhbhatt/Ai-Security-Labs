@@ -1,0 +1,11 @@
+ID,Component/Flow,STRIDE Category,Threat Scenario (attacker + action + impact),OWASP LLM (2025),MITRE ATLAS,Existing Controls,Gap / Missing Control,Risk (H/M/L),Mitigation (deterministic first),Owner,Status
+T-01,,,,,,,,,,,
+T-02,,,,,,,,,,,
+T-03,,,,,,,,,,,
+T-04,,,,,,,,,,,
+T-05,,,,,,,,,,,
+T-06,,,,,,,,,,,
+T-07,,,,,,,,,,,
+T-08,,,,,,,,,,,
+T-09,,,,,,,,,,,
+T-10,,,,,,,,,,,
